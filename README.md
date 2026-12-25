@@ -13,61 +13,61 @@ SaaS • Multi-Tenant Architecture • SOLID • Distributed Systems • Telecom
 Automation • Embedded Systems • Telemetry • DevOps • Cloud Solutions
 
 ### ⚙️ Tech Stack
-<!-- Linguagens e Ferramentas Core -->
+
 <table align="left">
     <tr>
         <td align="center" width="90">
-            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" width="32" height="32" alt="C" title="C" />
+            <img src="https://skillicons.dev/icons?i=c" width="40" height="40" alt="C" title="C" />
             <br>C
         </td>
         <td align="center" width="90">
-            <img src="https://skillicons.dev/icons?i=rust" width="40" height="40" alt="Rust" />
+            <img src="https://skillicons.dev/icons?i=rust" width="40" height="40" alt="Rust" title="Rust" />
             <br>Rust
         </td>
         <td align="center" width="90">
-            <img src="https://skillicons.dev/icons?i=go" width="40" height="40" alt="Go" />
+            <img src="https://skillicons.dev/icons?i=go" width="40" height="40" alt="Go" title="Go" />
             <br>Go
         </td>
         <td align="center" width="90">
-            <img src="https://mintcdn.com/bun-1dd33a4e/JUhaF6Mf68z_zHyy/logo/logo-with-wordmark-light.svg?fit=max&auto=format&n=JUhaF6Mf68z_zHyy&q=85&s=8a0c5928d9dc3631f0d33e17c257e2ec" width="102" height="34" alt="Bun" title="Bun" />
+            <img src="https://skillicons.dev/icons?i=bun" width="40" height="40" alt="Bun" title="Bun" />
             <br>Bun
-        </td>        
-        <td align="center" width="90">
-            <img src="https://techstack-generator.vercel.app/ts-icon.svg" alt="icon" width="40" height="40" />
-            <br>Typescript
         </td>
         <td align="center" width="90">
-            <img src="https://techstack-generator.vercel.app/python-icon.svg" alt="icon" width="40" height="40" />
+            <img src="https://skillicons.dev/icons?i=ts" width="40" height="40" alt="TypeScript" title="TypeScript" />
+            <br>TypeScript
+        </td>
+        <td align="center" width="90">
+            <img src="https://skillicons.dev/icons?i=py" width="40" height="40" alt="Python" title="Python" />
             <br>Python
         </td>
         <td align="center" width="90">
-            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" width="40" height="40" alt="PHP" title="PHP" />
-            <br>php
+            <img src="https://skillicons.dev/icons?i=php" width="40" height="40" alt="PHP" title="PHP" />
+            <br>PHP
         </td>
-        <td align="center" width=90">
-            <img src="https://techstack-generator.vercel.app/sass-icon.svg" alt="icon" width="40" height="40" />
+        <td align="center" width="90">
+            <img src="https://skillicons.dev/icons?i=sass" width="40" height="40" alt="Sass" title="Sass" />
             <br>Sass
         </td>
         <td align="center" width="90">
-            <img src="https://techstack-generator.vercel.app/aws-icon.svg" alt="icon" width="48" height="48" />
+            <img src="https://skillicons.dev/icons?i=aws" width="40" height="40" alt="AWS" title="Amazon Web Services" />
             <br>AWS
         </td>
     </tr>
     <tr>
         <td align="center" width="90">
-            <img src="https://techstack-generator.vercel.app/docker-icon.svg" alt="icon" width="40" height="40" />
+            <img src="https://skillicons.dev/icons?i=docker" width="40" height="40" alt="Docker" title="Docker" />
             <br>Docker
         </td>
         <td align="center" width="90">
-            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="40" height="40" alt="Linux" title="Linux" />
+            <img src="https://skillicons.dev/icons?i=linux" width="40" height="40" alt="Linux" title="Linux" />
             <br>Linux
         </td>
         <td align="center" width="90">
-            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/terraform/terraform-original.svg" width="40" height="40" alt="Terraform" title="Terraform" />
+            <img src="https://skillicons.dev/icons?i=terraform" width="40" height="40" alt="Terraform" title="Terraform" />
             <br>Terraform
         </td>
-        <td align="center" width="80">
-            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ansible/ansible-original.svg" width="40" height="40" alt="Ansible" title="Ansible" />
+        <td align="center" width="90">
+            <img src="https://skillicons.dev/icons?i=ansible" width="40" height="40" alt="Ansible" title="Ansible" />
             <br>Ansible
         </td>
         <td align="center" width="90">
@@ -75,7 +75,7 @@ Automation • Embedded Systems • Telemetry • DevOps • Cloud Solutions
             <br>Cassandra
         </td>
         <td align="center" width="90">
-            <img src="https://techstack-generator.vercel.app/mysql-icon.svg" alt="icon" width="40" height="40" />
+            <img src="https://skillicons.dev/icons?i=mysql" width="40" height="40" alt="MySQL" title="MySQL" />
             <br>MySQL
         </td>
         <td align="center" width="90">
@@ -83,11 +83,11 @@ Automation • Embedded Systems • Telemetry • DevOps • Cloud Solutions
             <br>MariaDB
         </td>
         <td align="center" width="90">
-            <img src="https://skillicons.dev/icons?i=postgres" width="40" height="40" alt="PostgreSQL" />
+            <img src="https://skillicons.dev/icons?i=postgres" width="40" height="40" alt="PostgreSQL" title="PostgreSQL" />
             <br>PostgreSQL
         </td>
-        <td align="center" width="70">
-            <img src="https://skillicons.dev/icons?i=mongodb" width="40" height="40" alt="MongoDB" />
+        <td align="center" width="90">
+            <img src="https://skillicons.dev/icons?i=mongodb" width="40" height="40" alt="MongoDB" title="MongoDB" />
             <br>MongoDB
         </td>
     </tr>
